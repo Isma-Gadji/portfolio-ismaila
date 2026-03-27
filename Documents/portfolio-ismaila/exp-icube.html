@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iCube FabLab — Ismaila Gadji</title>
+  <meta name="description" content="Stage iCube FabLab INSA Strasbourg — Prothèse myoélectrique ESP32 BLE, Ismaila Gadji 2024.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">IG</span>
+        <span class="brand-text">Ismaila Gadji</span>
+      </a>
+      <nav class="nav">
+        <a href="profil.html" data-i18n="nav.profile">Profil</a>
+        <a href="competences.html" data-i18n="nav.skills">Compétences</a>
+        <a href="experiences.html" data-i18n="nav.experience">Expériences</a>
+        <a href="formation.html" data-i18n="nav.education">Formation</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="topbar-right">
+        <div class="lang-switcher">
+          <button class="lang-btn" data-lang="fr">FR</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="es">ES</button>
+        </div>
+        <a class="button button-ghost" href="contact.html" data-i18n="nav.contact_btn">Me contacter</a>
+      </div>
+    </header>
+
+    <main>
+
+      <!-- PAGE HERO -->
+      <section class="page-hero reveal">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane">
+          <a href="index.html" data-i18n="breadcrumb.home">Accueil</a>
+          <span class="breadcrumb-sep">›</span>
+          <a href="experiences.html" data-i18n="breadcrumb.experience">Expériences</a>
+          <span class="breadcrumb-sep">›</span>
+          <span class="breadcrumb-current" data-i18n="breadcrumb.icube">iCube FabLab</span>
+        </nav>
+        <p class="eyebrow">ST4 · 06/2024 – 08/2024 · Strasbourg</p>
+        <h1>iCube FabLab — Prothèse myoélectrique</h1>
+        <p class="lead">Systèmes embarqués et prothèse myoélectrique V2 au FabLab INSA Strasbourg.</p>
+      </section>
+
+      <!-- FULL EXPERIENCE CONTENT -->
+      <section class="section">
+        <div class="timeline">
+
+          <article class="timeline-item card myo-card reveal">
+
+            <div class="myo-header">
+              <div>
+                <p class="timeline-date">13/06/2024 – 08/08/2024 | FabLab INSA Strasbourg</p>
+                <h3>iCube — FabLab INSA Strasbourg</h3>
+                <p class="role">Stagiaire technicien (ST4) — Systèmes embarqués &amp; Prothèse myoélectrique</p>
+              </div>
+              <div class="myo-badge">
+                <span class="myo-badge-label">ST4</span>
+                <span class="myo-badge-sub">Stage technicien</span>
+              </div>
+            </div>
+
+            <div class="myo-context">
+              <span class="myo-project-tag">Prothèse myoélectrique V2</span>
+              <p>Projet de R&amp;D au <strong>FabLab INSA Strasbourg</strong>, encadré par M. <strong>CHIBANE Hicham</strong> (MCF, laboratoire iCube).
+              Objectif : poursuivre la conception de la <strong>prothèse myoélectrique V2</strong> initiée par DOUMBIA Korotoumou &amp; BAKIR Mehdi (V1 — ABS, 350 g).
+              Mission principale : développer le système embarqué complet — brassard <strong>Myo Armband</strong> (8 capteurs EMG, Bluetooth BLE 4.0) →
+              ESP32 → drivers DRV8833 → 4 moteurs GA12-N20 — pour actionner en temps réel les doigts d'une main robotisée imprimée en 3D,
+              avec rotation motorisée du poignet.</p>
+            </div>
+
+            <div class="myo-evolution">
+              <p class="myo-section-label">Héritage &amp; évolution du projet</p>
+              <div class="myo-evo-timeline">
+                <div class="myo-evo-step myo-evo-v1">
+                  <strong>Prothèse V1 — Base héritée</strong>
+                  <p>Travaux de DOUMBIA Korotoumou &amp; BAKIR Mehdi.<br>
+                  Méthodologie TRIZ + matrice FBS.<br>
+                  Impression ABS · 350 g · servomoteurs SG90.<br>
+                  PCB custom : ESP32 + DRV8833×2 + A4988.</p>
+                </div>
+                <div class="myo-evo-arrow">&#8594;</div>
+                <div class="myo-evo-step myo-evo-ismaila">
+                  <strong>Contribution ST4 — Ismaila Gadji</strong>
+                  <p>Validation liaison BLE (MyoBridge).<br>
+                  Remplacement SG90 → GA12-N20 (0,2 Nm, ∅12 mm).<br>
+                  Pilotage simultané de 4 moteurs.<br>
+                  Latence geste → commande &lt; 100 ms.</p>
+                </div>
+                <div class="myo-evo-arrow">&#8594;</div>
+                <div class="myo-evo-step myo-evo-v2">
+                  <strong>Prothèse V2 — Objectif cible</strong>
+                  <p>Matériau ONYX + fibre de carbone · 920 g.<br>
+                  Embouts silicone Shore A 20 (préhension).<br>
+                  Poignet motorisé ±90° (pronation / supination).<br>
+                  Coût matière estimé : ~400 €.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="myo-architecture">
+              <p class="myo-section-label">Architecture système embarqué</p>
+              <div class="arch-flow">
+                <div class="arch-block arch-sensor">
+                  <span class="arch-icon-box">EMG</span>
+                  <strong>Brassard Myo</strong>
+                  <small>8 capteurs EMG</small>
+                  <span class="arch-detail">Bluetooth BLE 4.0</span>
+                </div>
+                <div class="arch-arrow">&#8594;</div>
+                <div class="arch-block arch-mcu">
+                  <span class="arch-icon-box">MCU</span>
+                  <strong>ESP32</strong>
+                  <small>MyoBridge lib.</small>
+                  <span class="arch-detail">5 poses gestuelles</span>
+                </div>
+                <div class="arch-arrow">&#8594;</div>
+                <div class="arch-block arch-drv">
+                  <span class="arch-icon-box">DRV</span>
+                  <strong>DRV8833 ×2</strong>
+                  <small>Driver DC — PWM</small>
+                  <span class="arch-detail">2,7–10,8 V · 1,5 A/ch</span>
+                </div>
+                <div class="arch-arrow">&#8594;</div>
+                <div class="arch-block arch-motor">
+                  <span class="arch-icon-box">MTR</span>
+                  <strong>4× GA12-N20</strong>
+                  <small>DC réducteur ∅12 mm</small>
+                  <span class="arch-detail">12 V · 100 rpm · 0,2 Nm</span>
+                </div>
+                <div class="arch-arrow">&#8594;</div>
+                <div class="arch-block arch-end">
+                  <span class="arch-icon-box">3D</span>
+                  <strong>Main robotisée</strong>
+                  <small>4 doigts + poignet</small>
+                  <span class="arch-detail">ABS · silicone Shore A 20</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="myo-meca">
+              <p class="myo-section-label">Conception mécanique de la main</p>
+              <div class="myo-meca-grid">
+                <div class="myo-meca-item">
+                  <strong>Articulation des doigts — flexion</strong>
+                  <p>Chaque doigt est actionné par un câble tendon relié à un moteur
+                  <strong>GA12-N20</strong>. La bobine de câble, entraînée en rotation,
+                  tire le tendon et provoque la flexion de la phalange distale.</p>
+                </div>
+                <div class="myo-meca-item">
+                  <strong>Extension passive — ressort de compression</strong>
+                  <p>Le retour en position ouverte est assuré par un <strong>ressort de
+                  compression</strong> intégré dans la phalange proximale. Mécanisme entièrement
+                  passif, sans actionneur supplémentaire.</p>
+                </div>
+                <div class="myo-meca-item">
+                  <strong>Embouts de doigts silicone</strong>
+                  <p>Bouts de doigts moulés en <strong>silicone Shore A 20</strong> au FabLab
+                  pour améliorer l'adhérence et le confort de préhension. Duromètre choisi
+                  pour simuler la compliance du tissu humain.</p>
+                </div>
+                <div class="myo-meca-item">
+                  <strong>Rotation du poignet (pronation / supination)</strong>
+                  <p>Moteur <strong>pas-à-pas + réducteur planétaire</strong>, ±90° de rotation.
+                  Pièce entièrement détachable du corps de la prothèse. Driver A4988 sur
+                  le PCB hérité de la V1.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="myo-compare">
+              <p class="myo-section-label">Choix du moteur — analyse comparative</p>
+              <table class="myo-table">
+                <thead>
+                  <tr>
+                    <th>Critère</th>
+                    <th class="myo-table-old">SG90 servo (rejeté)</th>
+                    <th class="myo-table-new">GA12-N20 DC (retenu)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Couple nominal</td>
+                    <td class="myo-table-old">0,12 Nm</td>
+                    <td class="myo-table-new myo-table-win">0,20 Nm ✓</td>
+                  </tr>
+                  <tr>
+                    <td>Diamètre / encombrement</td>
+                    <td class="myo-table-old">∅ 23 mm (incompatible paume)</td>
+                    <td class="myo-table-new myo-table-win">∅ 12 mm — 2× plus compact ✓</td>
+                  </tr>
+                  <tr>
+                    <td>Type de mouvement</td>
+                    <td class="myo-table-old">Angulaire limité (180°)</td>
+                    <td class="myo-table-new myo-table-win">Rotatif continu (100 rpm) ✓</td>
+                  </tr>
+                  <tr>
+                    <td>Mode de pilotage</td>
+                    <td class="myo-table-old">PWM servo (signal spécifique)</td>
+                    <td class="myo-table-new myo-table-win">Pont-H DRV8833 — PWM standard ✓</td>
+                  </tr>
+                  <tr>
+                    <td>Protection driver</td>
+                    <td class="myo-table-old">Aucune</td>
+                    <td class="myo-table-new myo-table-win">Thermique + court-circuit ✓</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="myo-gestures">
+              <p class="myo-section-label">5 poses gestuelles reconnues par le Myo Armband</p>
+              <div class="gestures-grid">
+                <div class="gesture-chip"><span class="gesture-num">1</span>Fist — poing fermé → flexion index</div>
+                <div class="gesture-chip"><span class="gesture-num">2</span>Wave In — flexion poignet → moteur 2</div>
+                <div class="gesture-chip"><span class="gesture-num">3</span>Wave Out — extension poignet → moteur 3</div>
+                <div class="gesture-chip"><span class="gesture-num">4</span>Fingers Spread — doigts écartés → ouverture</div>
+                <div class="gesture-chip"><span class="gesture-num">5</span>Double Tap — repos / reset moteurs</div>
+              </div>
+            </div>
+
+            <div class="myo-missions">
+              <div class="myo-mission">
+                <span class="myo-num">01</span>
+                <div>
+                  <strong>Prise en main &amp; tests unitaires composant par composant</strong>
+                  <p>Configuration IDE Arduino pour ESP32, Arduino UNO et NANO. Installation des
+                  bibliothèques <em>Myoduino</em>, <em>MyoBridge</em>, <em>ESP32Servo.h</em>,
+                  <em>ESP32PWM.h</em>. Rédaction et exécution du code <em>Blink</em> pour valider
+                  la chaîne de téléversement, puis allumage de LED conditionnés à une pose
+                  gestuelle Myo pour valider la réception BLE avant tout pilotage moteur.</p>
+                </div>
+              </div>
+              <div class="myo-mission">
+                <span class="myo-num">02</span>
+                <div>
+                  <strong>Liaison BLE Myo Armband ↔ ESP32 — abandon voie Wi-Fi</strong>
+                  <p>Trois tentatives de connexion Wi-Fi (codes <em>wifiserveur</em>, <em>Wifi</em>,
+                  <em>Wifi2</em>) échouées — protocole Myo obsolète, absence de documentation à
+                  jour. Pivot vers <strong>Bluetooth BLE 4.0</strong> via la bibliothèque
+                  <em>MyoBridge</em> : lecture du firmware Myo, de l'adresse MAC, du niveau de
+                  batterie et des 5 poses gestuelles sur port série en temps réel.</p>
+                </div>
+              </div>
+              <div class="myo-mission">
+                <span class="myo-num">03</span>
+                <div>
+                  <strong>Pilotage moteur — DRV8833 + GA12-N20 (remplacement SG90)</strong>
+                  <p>Remplacement des SG90 (couple 0,12 Nm, ∅23 mm — trop encombrants et sous-dimensionnés)
+                  par les <strong>GA12-N20 12 V / 100 rpm (0,2 Nm, ∅12 mm)</strong>. Driver
+                  <em>DRV8833</em> : pont en H, commande PWM, protection thermique et contre-court-circuit
+                  intégrée. Développement progressif des scripts <em>moteur_esp1</em>,
+                  <em>moteur_esp2</em>, <em>moteur_esp4</em> (1, 2, puis 4 moteurs simultanés).</p>
+                </div>
+              </div>
+              <div class="myo-mission">
+                <span class="myo-num">04</span>
+                <div>
+                  <strong>Intégration système complète &amp; validation en boucle fermée</strong>
+                  <p>Assemblage de la chaîne entière : <em>Myo Armband → ESP32 (BLE) → 2× DRV8833 →
+                  4× GA12-N20 → main robotisée 3D</em>. Tests progressifs validés à 1, 2, puis
+                  4 moteurs. Chaque geste Myo active le moteur correspondant (flexion d'un doigt distinct,
+                  ouverture par ressort). Latence geste → commande mesurée et réduite à
+                  <strong>&lt; 100 ms</strong>.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="myo-code-block">
+              <p class="myo-section-label">Extrait de code — SimpleOutputFromPoses.ino (ESP32 + MyoBridge)</p>
+              <pre class="myo-pre"><code><span class="code-comment">// Callback déclenché à chaque changement de pose du brassard Myo</span>
+<span class="code-kw">void</span> <span class="code-fn">onPoseChanged</span>(Pose::Type pose) {
+  <span class="code-kw">switch</span> (pose) {
+
+    <span class="code-kw">case</span> Pose::fist:          <span class="code-comment">// Poing → flexion doigt 1 (index)</span>
+      drv.motorA(180, 0);  <span class="code-kw">break</span>;
+
+    <span class="code-kw">case</span> Pose::waveIn:        <span class="code-comment">// Wave In → flexion doigt 2</span>
+      drv.motorB(180, 0);  <span class="code-kw">break</span>;
+
+    <span class="code-kw">case</span> Pose::waveOut:       <span class="code-comment">// Wave Out → flexion doigt 3</span>
+      drv2.motorA(180, 0); <span class="code-kw">break</span>;
+
+    <span class="code-kw">case</span> Pose::fingersSpread: <span class="code-comment">// Doigts écartés → retour ressort (tout OFF)</span>
+      drv.allOff();
+      drv2.allOff();       <span class="code-kw">break</span>;
+
+    <span class="code-kw">default</span>: <span class="code-kw">break</span>;          <span class="code-comment">// doubleTap → repos</span>
+  }
+}</code></pre>
+            </div>
+
+            <div class="myo-challenges">
+              <p class="myo-section-label">Problèmes rencontrés &amp; solutions mises en œuvre</p>
+              <div class="challenge-grid">
+                <div class="challenge-item">
+                  <div class="challenge-half challenge-prob">
+                    <span class="ch-tag ch-tag--warn">Problème</span>
+                    <strong>Connexion Wi-Fi non viable</strong>
+                    <p>Aucune documentation à jour pour relier le Myo via Wi-Fi. Trois tentatives
+                    de serveur IP ESP32 infructueuses — protocole Myo obsolète côté SDK.</p>
+                  </div>
+                  <div class="challenge-half challenge-sol">
+                    <span class="ch-tag ch-tag--ok">Solution</span>
+                    <strong>Pivot vers Bluetooth BLE 4.0</strong>
+                    <p>Intégration de <em>MyoBridge</em>, nativement compatible avec le Myo,
+                    documentation active et communication stable en temps réel dès le 1er test.</p>
+                  </div>
+                </div>
+                <div class="challenge-item">
+                  <div class="challenge-half challenge-prob">
+                    <span class="ch-tag ch-tag--warn">Problème</span>
+                    <strong>Panne de la carte ESP32</strong>
+                    <p>Refus de téléversement après plusieurs cycles. Remplacement du condensateur
+                    de découplage et des câbles USB sans résultat concluant.</p>
+                  </div>
+                  <div class="challenge-half challenge-sol">
+                    <span class="ch-tag ch-tag--ok">Solution</span>
+                    <strong>Fallback Arduino UNO + commande nouvelle carte</strong>
+                    <p>Arduino UNO utilisé comme plateforme de secours pour valider la logique
+                    de pilotage moteur / LED en attendant la nouvelle ESP32 commandée.</p>
+                  </div>
+                </div>
+                <div class="challenge-item">
+                  <div class="challenge-half challenge-prob">
+                    <span class="ch-tag ch-tag--warn">Problème</span>
+                    <strong>SG90 : couple et encombrement insuffisants</strong>
+                    <p>Couple 0,12 Nm insuffisant pour la flexion des doigts sous charge. Corps
+                    ∅23 mm incompatible avec l'espace disponible dans la paume de la prothèse.</p>
+                  </div>
+                  <div class="challenge-half challenge-sol">
+                    <span class="ch-tag ch-tag--ok">Solution</span>
+                    <strong>GA12-N20 + DRV8833 (pont-H)</strong>
+                    <p>Moteur DC réducteur ∅12 mm, couple doublé (0,2 Nm à 100 rpm). Driver DRV8833 :
+                    pilotage PWM, protection thermique et contre-court-circuit intégrée.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="myo-pcb">
+              <p class="myo-section-label">PCB custom — héritage V1 (DOUMBIA / BAKIR Mehdi)</p>
+              <div class="myo-pcb-grid">
+                <div class="myo-pcb-item">
+                  <strong>ESP32</strong>
+                  <span>Microcontrôleur principal — BLE + génération PWM multi-canaux</span>
+                </div>
+                <div class="myo-pcb-item">
+                  <strong>DRV8833 ×2</strong>
+                  <span>Drivers DC moteurs doigts — 4 canaux, pont-H, 1,5 A/canal</span>
+                </div>
+                <div class="myo-pcb-item">
+                  <strong>A4988</strong>
+                  <span>Driver moteur pas-à-pas — pilotage poignet (pronation / supination)</span>
+                </div>
+                <div class="myo-pcb-item">
+                  <strong>Régulateurs 3,3 V / 5 V</strong>
+                  <span>Alimentation multi-niveaux — logique ESP32, drivers et moteurs</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="myo-achievements">
+              <p class="myo-achievements-label">Résultats &amp; métriques clés</p>
+              <div class="myo-achievements-grid">
+                <div class="myo-achievement">
+                  <span>4 moteurs pilotés</span>
+                  <p>Contrôle simultané des 4 GA12-N20 en temps réel depuis les contractions musculaires</p>
+                </div>
+                <div class="myo-achievement">
+                  <span>&lt; 100 ms</span>
+                  <p>Latence mesurée entre geste Myo et activation moteur sur prototype assemblé</p>
+                </div>
+                <div class="myo-achievement">
+                  <span>5 poses BLE</span>
+                  <p>Reconnaissance fiable de 5 gestes distincts via MyoBridge sur ESP32 en temps réel</p>
+                </div>
+                <div class="myo-achievement">
+                  <span>~400 € · 920 g</span>
+                  <p>Coût matière et masse totale cibles pour la V2 en ONYX + fibre de carbone</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="myo-gallery">
+              <p class="myo-gallery-label">Matériels &amp; montages</p>
+              <div class="myo-gallery-grid">
+                <figure class="myo-photo myo-photo--wide">
+                  <img src="myo-branchement-esp32.jpg" alt="Schéma de branchement ESP32 — 4 moteurs GA12-N20 via 2× DRV8833" loading="lazy">
+                  <figcaption>Schéma de câblage complet — ESP32 + 2× DRV8833 + 4× GA12-N20</figcaption>
+                </figure>
+                <figure class="myo-photo">
+                  <img src="myo-armband.jpg" alt="Brassard MYO Armband 8 capteurs EMG Bluetooth BLE" loading="lazy">
+                  <figcaption>Brassard MYO Armband — 8 capteurs EMG</figcaption>
+                </figure>
+                <figure class="myo-photo">
+                  <img src="myo-esp32.jpg" alt="Carte de développement ESP32 avec module BLE intégré" loading="lazy">
+                  <figcaption>ESP32 — microcontrôleur BLE</figcaption>
+                </figure>
+                <figure class="myo-photo">
+                  <img src="myo-moteur-ga12.jpg" alt="Comparatif taille moteur GA12-N20 vs servomoteur SG90" loading="lazy">
+                  <figcaption>GA12-N20 vs SG90 — comparatif dimensionnel</figcaption>
+                </figure>
+                <figure class="myo-photo">
+                  <img src="myo-montage-physique.jpg" alt="Montage physique sur breadboard — ESP32 + DRV8833 + moteurs" loading="lazy">
+                  <figcaption>Montage physique — 4 moteurs actifs</figcaption>
+                </figure>
+                <figure class="myo-photo">
+                  <img src="myo-prothese-test.jpg" alt="Test de la main robotisée 3D avec le système embarqué complet" loading="lazy">
+                  <figcaption>Validation — main robotisée 3D assemblée</figcaption>
+                </figure>
+              </div>
+            </div>
+
+            <ul class="tag-list myo-tech">
+              <li>ESP32</li>
+              <li>Arduino UNO / NANO</li>
+              <li>Myo Armband</li>
+              <li>Bluetooth BLE 4.0</li>
+              <li>MyoBridge</li>
+              <li>Myoduino</li>
+              <li>GA12-N20 DC</li>
+              <li>DRV8833</li>
+              <li>A4988</li>
+              <li>PWM / Pont-H</li>
+              <li>EMG</li>
+              <li>C++ / Arduino IDE</li>
+              <li>Impression 3D ABS / ONYX</li>
+              <li>PCB custom</li>
+              <li>Silicone Shore A 20</li>
+              <li>FabLab INSA</li>
+            </ul>
+
+          </article>
+
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <p>&copy; <span id="year"></span> <span data-i18n="footer.copy">Ismaila Gadji. Portfolio personnel en HTML, CSS et JavaScript.</span></p>
+        <div class="footer-links">
+          <a href="mailto:ismailagdj@gmail.com">ismailagdj@gmail.com</a>
+          <span>·</span>
+          <a href="tel:+33771373796">+33 7 71 37 37 96</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+  <script src="i18n.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

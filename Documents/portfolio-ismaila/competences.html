@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compétences — Ismaila Gadji</title>
+  <meta name="description" content="Compétences techniques de Ismaila Gadji : électrotechnique, logiciels, automatique, langues et savoir-être.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">IG</span>
+        <span class="brand-text">Ismaila Gadji</span>
+      </a>
+      <nav class="nav">
+        <a href="profil.html" data-i18n="nav.profile">Profil</a>
+        <a href="competences.html" data-i18n="nav.skills">Compétences</a>
+        <a href="experiences.html" data-i18n="nav.experience">Expériences</a>
+        <a href="formation.html" data-i18n="nav.education">Formation</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="topbar-right">
+        <div class="lang-switcher">
+          <button class="lang-btn" data-lang="fr">FR</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="es">ES</button>
+        </div>
+        <a class="button button-ghost" href="contact.html" data-i18n="nav.contact_btn">Me contacter</a>
+      </div>
+    </header>
+
+    <main>
+
+      <!-- PAGE HERO -->
+      <section class="page-hero reveal">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane">
+          <a href="index.html" data-i18n="breadcrumb.home">Accueil</a>
+          <span class="breadcrumb-sep">›</span>
+          <span class="breadcrumb-current" data-i18n="nav.skills">Compétences</span>
+        </nav>
+        <p class="eyebrow" data-i18n="page.skills.eyebrow">Compétences</p>
+        <h1 data-i18n="page.skills.title">Des compétences transversales entre études, terrain et outils numériques.</h1>
+        <p class="lead" data-i18n="page.skills.desc">Maîtrise des outils industriels, logiciels de simulation et langages de programmation.</p>
+      </section>
+
+      <!-- SKILLS LAYOUT — 3 colonnes -->
+      <section class="section reveal">
+        <div class="skills-layout">
+
+          <article class="card">
+            <h3 data-i18n="skills.electrical.title">Domaine électrique</h3>
+            <ul class="tag-list">
+              <li data-i18n="skills.electrical.tag1">Conception de circuits électriques</li>
+              <li data-i18n="skills.electrical.tag2">Analyse d'installations</li>
+              <li data-i18n="skills.electrical.tag3">Maintenance préventive et corrective</li>
+              <li data-i18n="skills.electrical.tag4">Basse et haute tension</li>
+              <li data-i18n="skills.electrical.tag5">Lecture de plans et schémas</li>
+              <li data-i18n="skills.electrical.tag6">Norme NF C 15-100</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3 data-i18n="skills.software.title">Logiciels et outils</h3>
+            <ul class="tag-list">
+              <li>MATLAB</li>
+              <li>Proteus</li>
+              <li>Psim</li>
+              <li>AutoCAD</li>
+              <li>ETS5</li>
+              <li>SolidWorks</li>
+              <li>Arduino</li>
+              <li>Pack Office 365</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3 data-i18n="skills.automatic.title">Automatique &amp; signaux</h3>
+            <ul class="tag-list">
+              <li data-i18n="skills.automatic.tag1">Asservissement (PID, correcteurs)</li>
+              <li data-i18n="skills.automatic.tag2">Traitement de signaux (EMG, Python, MATLAB)</li>
+              <li data-i18n="skills.automatic.tag3">Modélisation de systèmes</li>
+              <li data-i18n="skills.automatic.tag4">Programmation : Python, C++, Java</li>
+            </ul>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- LANGUES -->
+      <section class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="skills.languages.title">Langues</p>
+        </div>
+
+        <div class="lang-cards-row">
+
+          <div class="lang-level-card">
+            <div class="lang-flag">🇫🇷</div>
+            <p class="lang-name" data-i18n="skills.lang.fr">Français</p>
+            <span class="lang-level" data-i18n="skills.lang.native">Natif</span>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="100%"></div>
+              </div>
+              <span class="lang-pct">100%</span>
+            </div>
+          </div>
+
+          <div class="lang-level-card">
+            <div class="lang-flag">🇬🇧</div>
+            <p class="lang-name" data-i18n="skills.lang.en">Anglais</p>
+            <span class="lang-level">B2</span>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="72%"></div>
+              </div>
+              <span class="lang-pct">72%</span>
+            </div>
+          </div>
+
+          <div class="lang-level-card">
+            <div class="lang-flag">🇪🇸</div>
+            <p class="lang-name" data-i18n="skills.lang.es">Espagnol</p>
+            <span class="lang-level">B2</span>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="72%"></div>
+              </div>
+              <span class="lang-pct">72%</span>
+            </div>
+          </div>
+
+          <div class="lang-level-card">
+            <div class="lang-flag">🇸🇳</div>
+            <p class="lang-name" data-i18n="skills.lang.wo">Wolof</p>
+            <span class="lang-level" data-i18n="skills.lang.native">Natif</span>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="100%"></div>
+              </div>
+              <span class="lang-pct">100%</span>
+            </div>
+          </div>
+
+          <div class="lang-level-card">
+            <div class="lang-flag">🇸🇦</div>
+            <p class="lang-name" data-i18n="skills.lang.ar">Arabe</p>
+            <span class="lang-level">A1</span>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="15%"></div>
+              </div>
+              <span class="lang-pct">15%</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SAVOIR-ÊTRE -->
+      <section class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="skills.soft.title">Savoir-être</p>
+        </div>
+        <article class="card accent-card">
+          <ul class="tag-list">
+            <li data-i18n="skills.soft.tag1">Esprit d'analyse</li>
+            <li data-i18n="skills.soft.tag2">Rigueur</li>
+            <li data-i18n="skills.soft.tag3">Anticipation</li>
+            <li data-i18n="skills.soft.tag4">Capacité relationnelle</li>
+            <li data-i18n="skills.soft.tag5">Communication rédactionnelle</li>
+            <li data-i18n="skills.soft.tag6">Sens du collectif</li>
+          </ul>
+        </article>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <p>&copy; <span id="year"></span> <span data-i18n="footer.copy">Ismaila Gadji. Portfolio personnel en HTML, CSS et JavaScript.</span></p>
+        <div class="footer-links">
+          <a href="mailto:ismailagdj@gmail.com">ismailagdj@gmail.com</a>
+          <span>·</span>
+          <a href="tel:+33771373796">+33 7 71 37 37 96</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+  <script src="i18n.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
